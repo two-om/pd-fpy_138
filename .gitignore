@@ -1,0 +1,20 @@
+# Виртуальное окружение
+venv/
+
+# Данные и результаты
+data/
+*.jpg
+*.png
+result.json
+
+# Системные файлы IDE
+.idea/
+__pycache__/
+*.pyc
+
+# Конфиденциальные данные
+config.json
+token.txt
+
+# macOS служебные файлы
+.DS_Store
